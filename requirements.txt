@@ -1,0 +1,8 @@
+feedparser
+requests
+yfinance
+langchain-core
+langchain-ollama
+pydantic
+python-dotenv
+pytest
